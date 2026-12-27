@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Tech stack: Kotlin, Jetpack Compose, Android, JavaScript, HTML and CSS, GitHub Actions">
+  <defs>
+    <style>
+      .chip{fill:#10151d;stroke:#263242;stroke-width:1.5}
+      .label{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;font-size:21px;font-weight:600;fill:#e6edf3}
+      .glyph{font-family:ui-monospace,'SF Mono',Consolas,monospace;font-size:22px;font-weight:700;fill:#22d3ee}
+    </style>
+  </defs>
+  <g>
+    <rect class="chip" x="6" y="26" width="176" height="80" rx="20"/>
+    <text class="glyph" x="34" y="76">K</text><text class="label" x="66" y="76">Kotlin</text>
+
+    <rect class="chip" x="198" y="26" width="268" height="80" rx="20"/>
+    <text class="glyph" x="226" y="76">&#9672;</text><text class="label" x="262" y="76">Jetpack Compose</text>
+
+    <rect class="chip" x="482" y="26" width="196" height="80" rx="20"/>
+    <text class="glyph" x="510" y="76">&#9650;</text><text class="label" x="546" y="76">Android</text>
+
+    <rect class="chip" x="694" y="26" width="216" height="80" rx="20"/>
+    <text class="glyph" x="722" y="76">JS</text><text class="label" x="766" y="76">JavaScript</text>
+
+    <rect class="chip" x="926" y="26" width="268" height="80" rx="20"/>
+    <text class="glyph" x="954" y="76">&lt;/&gt;</text><text class="label" x="1012" y="76">HTML &#183; CSS</text>
+  </g>
+</g>
+</svg>
